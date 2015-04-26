@@ -41,7 +41,7 @@ Note that the second set of Branch commands could use other nouns (like "Commit"
 | remote        | Get-Remote          | List remote repositories | grm
 | cherry-pick   | Import-Commit       | Apply the changes introduced by some existing commits | ipcm
 | blame         | Get-Blame           | Show what revision and author last modified each line of a file |
-| rebase        | Move-Changes        | Forward-port local commits to the updated upstream head  |
+| rebase        | Set-Branch, Move-Branch? | Forward-port local commits to the updated upstream head  |
 | submodule add | Add-Submodule       | Add the given repository as a submodule at the given path | asm
 | submodule update | Update-Submodule | Update the registered submodules | usm
 | submodule status | Test-Submodule   | Show the status of the submodules | tsm
